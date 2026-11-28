@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- The vØrk node v0.7.0 ([release notes](https://github.com/vooteleaer/vork/releases/tag/v0.7.0)): your devices' names, `.vork` names and IPv4 addresses are kept in the list of devices they share, so they stay the same on every device whether a device is online or not.
+
 ## 0.6.1
 
 - The node's local API for applications is in `/share/vork` (the add-on maps `/share`), so the new vØrk storage add-on can run on it.
