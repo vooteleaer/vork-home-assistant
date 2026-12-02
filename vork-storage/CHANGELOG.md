@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- vØrk storage v0.7.0 ([release notes](https://github.com/vooteleaer/vork-storage/releases/tag/v0.7.0)): records copied between libraries, lazily held libraries that start faster.
+
 ## 0.6.2
 
 - Your libraries in Home Assistant's media browser: install the **vØrk storage** integration from this repository (HACS), and the add-on offers itself to it. Photos, videos and music play from there, fetched as they're opened; nothing is copied. vØrk storage v0.6.2.
