@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+- The vØrk node v0.8.0 ([release notes](https://github.com/vooteleaer/vork/releases/tag/v0.8.0)): round-trip times for every device, and turning the exit switch on or off in the dashboard takes effect at once.
+
 ## 0.7.0
 
 - The vØrk node v0.7.0 ([release notes](https://github.com/vooteleaer/vork/releases/tag/v0.7.0)): your devices' names, `.vork` names and IPv4 addresses are kept in the list of devices they share, so they stay the same on every device whether a device is online or not.
