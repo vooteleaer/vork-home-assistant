@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0
+
+- vØrk storage v0.8.0 ([release notes](https://github.com/vooteleaer/vork-storage/releases/tag/v0.8.0)): released with vØrk 0.8.0; lists given on the command line are stored as lists.
+
 ## 0.7.0
 
 - vØrk storage v0.7.0 ([release notes](https://github.com/vooteleaer/vork-storage/releases/tag/v0.7.0)): records copied between libraries, lazily held libraries that start faster.
