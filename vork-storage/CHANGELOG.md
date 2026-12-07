@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+- vØrk storage v0.9.0 ([release notes](https://github.com/vooteleaer/vork-storage/releases/tag/v0.9.0)): files already here are read much faster, and joining a large library shows its progress.
+
 ## 0.8.0
 
 - vØrk storage v0.8.0 ([release notes](https://github.com/vooteleaer/vork-storage/releases/tag/v0.8.0)): released with vØrk 0.8.0; lists given on the command line are stored as lists.
