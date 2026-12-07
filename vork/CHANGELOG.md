@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0
+
+- The vØrk node v0.9.0 ([release notes](https://github.com/vooteleaer/vork/releases/tag/v0.9.0)): vØrk Lite devices' services are really announced on Home Assistant's network, and `mdns_share` shares a machine's mDNS services with your devices on other networks.
+
 ## 0.8.0
 
 - The vØrk node v0.8.0 ([release notes](https://github.com/vooteleaer/vork/releases/tag/v0.8.0)): round-trip times for every device, and turning the exit switch on or off in the dashboard takes effect at once.
